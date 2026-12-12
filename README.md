@@ -1,6 +1,6 @@
 # Understanding Anime Ratings: The Role of Popularity, Structure, and Genre
 
-A data analysis project for STAT 847 using anime data collected through the MyAnimeList API.
+A data analysis project for STAT 847 at University of Waterloo using anime data collected through the MyAnimeList API.
 
 The project consists of two notebooks and an accompanying report:
 - `01_api_calls.ipynb` – Collecting anime data using the MyAnimeList API.
