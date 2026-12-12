@@ -5,6 +5,7 @@ A data analysis project for STAT 847 using anime data collected through the MyAn
 The project consists of two notebooks:
 - `01_api_calls.ipynb` – Collecting anime data using the MyAnimeList API.
 - `02_data_analysis.ipynb` – Exploring and analyzing the collected data using R.
+- `report.pdf` – Presenting the methodology, analysis, and results.
 
 The accompanying report presents the methodology, analysis, and results.
 
